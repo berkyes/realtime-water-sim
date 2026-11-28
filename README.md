@@ -1,6 +1,6 @@
 ﻿# Real-Time 3D Water Simulation
 
-![Real-Time 3D Water Simulation](docs/thumbnail.png)
+[![Real-Time 3D Water Simulation](docs/thumbnail.png)](https://berkyesildurak.com/experiments/water-simulation)
 
 Interactive particle liquid with raymarched metaball rendering.
 
