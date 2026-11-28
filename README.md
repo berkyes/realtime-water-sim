@@ -6,7 +6,7 @@ Interactive particle liquid with raymarched metaball rendering.
 
 A particle-based liquid. Blasting blocks reshapes the level, so the water finds a new path.
 
-**Demo:** [Live demo scenes]()
+**Demo:** [Live demo scenes](https://berkyesildurak.com/experiments)
 
 ## Technical notes
 
